@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="my" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FluentUS — အမေရိကန် အင်္ဂလိပ်စကားပြော Beginner to Pro</title>
+  <meta name="description" content="Learn natural American English from Beginner to Pro with Burmese explanations: spoken shortcuts, slang, proverbs, movie & TV decoding, workplace communication, and job interviews." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230D7377'/%3E%3Cpath d='M23 19a2 2 0 0 1-2 2H12l-3 3V11a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z' fill='none' stroke='%23ffffff' stroke-width='2.2' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Top Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <button type="button" class="brand" data-goto="home" aria-label="FluentUS Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            <path d="M8 10h.01"></path>
+            <path d="M12 10h.01"></path>
+            <path d="M16 10h.01"></path>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>FluentUS</strong>
+          <span class="brand-sub" id="brand-sub">American English</span>
+        </span>
+      </button>
+
+      <!-- Desktop Center Nav -->
+      <nav class="nav-pills" id="main-nav" aria-label="Main learning sections">
+        <button type="button" class="nav-pill active" data-tab="home">
+          <span class="mm-lbl">ပင်မ</span><span class="en-lbl">Home</span>
+        </button>
+        <button type="button" class="nav-pill" data-tab="shortcuts">
+          <span class="mm-lbl">အတိုကောက်</span><span class="en-lbl">Shortcuts</span>
+        </button>
+        <button type="button" class="nav-pill" data-tab="slang">
+          <span class="mm-lbl">ဗန်းစကား & စကားပုံ</span><span class="en-lbl">Slang & Proverbs</span>
+        </button>
+        <button type="button" class="nav-pill" data-tab="movies">
+          <span class="mm-lbl">ရုပ်ရှင် & TV</span><span class="en-lbl">Movies & TV</span>
+        </button>
+        <button type="button" class="nav-pill" data-tab="workplace">
+          <span class="mm-lbl">အလုပ် & အင်တာဗျူး</span><span class="en-lbl">Work & Interviews</span>
+        </button>
+        <button type="button" class="nav-pill" data-tab="practice">
+          <span class="mm-lbl">လေ့ကျင့်ခန်း</span><span class="en-lbl">Practice</span>
+        </button>
+      </nav>
+
+      <!-- Quiet Right Controls -->
+      <div class="header-actions">
+        <div class="streak-chip" title="Daily streak and XP">
+          <span class="streak-dot" aria-hidden="true"></span>
+          <span id="hud-streak">1</span>d · <strong id="hud-xp">0</strong> XP
+        </div>
+        <button type="button" class="icon-pill" id="toggle-lang" title="Switch Burmese / English mode">MM+EN</button>
+        <button type="button" class="icon-btn" id="toggle-theme" aria-label="Toggle dark mode" title="Toggle light/dark theme">
+          <svg id="theme-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Horizontal Nav -->
+    <div class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+      <button type="button" class="nav-pill active" data-tab="home"><span class="mm-lbl">ပင်မ</span><span class="en-lbl">Home</span></button>
+      <button type="button" class="nav-pill" data-tab="shortcuts"><span class="mm-lbl">အတိုကောက်</span><span class="en-lbl">Shortcuts</span></button>
+      <button type="button" class="nav-pill" data-tab="slang"><span class="mm-lbl">ဗန်းစကား & စကားပုံ</span><span class="en-lbl">Slang</span></button>
+      <button type="button" class="nav-pill" data-tab="movies"><span class="mm-lbl">ရုပ်ရှင် & TV</span><span class="en-lbl">Movies</span></button>
+      <button type="button" class="nav-pill" data-tab="workplace"><span class="mm-lbl">အလုပ် & အင်တာဗျူး</span><span class="en-lbl">Work</span></button>
+      <button type="button" class="nav-pill" data-tab="practice"><span class="mm-lbl">လေ့ကျင့်ခန်း</span><span class="en-lbl">Practice</span></button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container main-content">
+    <div id="view-root" class="view-root"></div>
+  </main>
+
+  <!-- Soft Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <strong>FluentUS</strong>
+        <span class="mm-text" id="footer-tip">နေ့စဉ် ၁၀ မိနစ် နားထောင်ပြီး အသံထွက်လိုက်ရွတ်ပါ — စာအုပ်အင်္ဂလိပ်ကနေ တကယ့်အမေရိကန် အသံကို ပြောင်းလဲပေးပါလိမ့်မယ်။</span>
+      </div>
+      <div class="footer-right">
+        <span id="voice-status" class="muted">Audio ready</span>
+        <button type="button" id="btn-reset" class="link-btn">Reset progress</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
